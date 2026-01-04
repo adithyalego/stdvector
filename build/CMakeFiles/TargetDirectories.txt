@@ -1,0 +1,4 @@
+C:/VirginiaTech/ece3514/a2prime/build/CMakeFiles/main.dir
+C:/VirginiaTech/ece3514/a2prime/build/CMakeFiles/test.dir
+C:/VirginiaTech/ece3514/a2prime/build/CMakeFiles/edit_cache.dir
+C:/VirginiaTech/ece3514/a2prime/build/CMakeFiles/rebuild_cache.dir

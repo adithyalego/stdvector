@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/VirginiaTech/ece3514/a2prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\main.dir\\main.cpp.obj -c C:\\VirginiaTech\\ece3514\\a2prime\\main.cpp",
+  "file": "C:\\VirginiaTech\\ece3514\\a2prime\\main.cpp",
+  "output": "CMakeFiles\\main.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/VirginiaTech/ece3514/a2prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\main.dir\\prime.cpp.obj -c C:\\VirginiaTech\\ece3514\\a2prime\\prime.cpp",
+  "file": "C:\\VirginiaTech\\ece3514\\a2prime\\prime.cpp",
+  "output": "CMakeFiles\\main.dir\\prime.cpp.obj"
+},
+{
+  "directory": "C:/VirginiaTech/ece3514/a2prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\test.dir\\tests.cpp.obj -c C:\\VirginiaTech\\ece3514\\a2prime\\tests.cpp",
+  "file": "C:\\VirginiaTech\\ece3514\\a2prime\\tests.cpp",
+  "output": "CMakeFiles\\test.dir\\tests.cpp.obj"
+},
+{
+  "directory": "C:/VirginiaTech/ece3514/a2prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\test.dir\\prime.cpp.obj -c C:\\VirginiaTech\\ece3514\\a2prime\\prime.cpp",
+  "file": "C:\\VirginiaTech\\ece3514\\a2prime\\prime.cpp",
+  "output": "CMakeFiles\\test.dir\\prime.cpp.obj"
+}
+]
